@@ -1,0 +1,60 @@
+{
+    "repositories": [
+        {
+            "repositoryArn": "arn:aws:ecr:eu-north-1:838829464188:repository/frontend",
+            "registryId": "838829464188",
+            "repositoryName": "frontend",
+            "repositoryUri": "838829464188.dkr.ecr.eu-north-1.amazonaws.com/frontend",
+            "createdAt": "2026-02-27T13:32:05.057000+00:00",
+            "imageTagMutability": "MUTABLE",
+            "imageScanningConfiguration": {
+                "scanOnPush": false
+            },
+            "encryptionConfiguration": {
+                "encryptionType": "AES256"
+            }
+        },
+        {
+            "repositoryArn": "arn:aws:ecr:eu-north-1:838829464188:repository/hamza-backend",
+            "registryId": "838829464188",
+            "repositoryName": "hamza-backend",
+            "repositoryUri": "838829464188.dkr.ecr.eu-north-1.amazonaws.com/hamza-backend",
+            "createdAt": "2026-03-09T13:15:07.088000+00:00",
+            "imageTagMutability": "MUTABLE",
+            "imageScanningConfiguration": {
+                "scanOnPush": true
+            },
+            "encryptionConfiguration": {
+                "encryptionType": "AES256"
+            }
+        },
+        {
+            "repositoryArn": "arn:aws:ecr:eu-north-1:838829464188:repository/hamza-frontend",
+            "registryId": "838829464188",
+            "repositoryName": "hamza-frontend",
+            "repositoryUri": "838829464188.dkr.ecr.eu-north-1.amazonaws.com/hamza-frontend",
+            "createdAt": "2026-03-09T13:15:07.079000+00:00",
+            "imageTagMutability": "MUTABLE",
+            "imageScanningConfiguration": {
+                "scanOnPush": true
+            },
+            "encryptionConfiguration": {
+                "encryptionType": "AES256"
+            }
+        },
+        {
+            "repositoryArn": "arn:aws:ecr:eu-north-1:838829464188:repository/backend",
+            "registryId": "838829464188",
+            "repositoryName": "backend",
+            "repositoryUri": "838829464188.dkr.ecr.eu-north-1.amazonaws.com/backend",
+            "createdAt": "2026-02-27T13:29:21.033000+00:00",
+            "imageTagMutability": "MUTABLE",
+            "imageScanningConfiguration": {
+                "scanOnPush": false
+            },
+            "encryptionConfiguration": {
+                "encryptionType": "AES256"
+            }
+        }
+    ]
+}

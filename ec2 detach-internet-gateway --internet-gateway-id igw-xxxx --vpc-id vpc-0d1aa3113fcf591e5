@@ -1,0 +1,83 @@
+{
+    "SecurityGroups": [
+        {
+            "GroupId": "sg-072a37ab9c03e5eb5",
+            "IpPermissionsEgress": [
+                {
+                    "IpProtocol": "-1",
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ],
+            "Tags": [
+                {
+                    "Key": "kubernetes.io/cluster/hamza-cluster",
+                    "Value": "owned"
+                }
+            ],
+            "VpcId": "vpc-0d1aa3113fcf591e5",
+            "SecurityGroupArn": "arn:aws:ec2:eu-north-1:838829464188:security-group/sg-072a37ab9c03e5eb5",
+            "OwnerId": "838829464188",
+            "GroupName": "k8s-elb-a95e90ca8394240c385d7a9aba174abf",
+            "Description": "Security group for Kubernetes ELB a95e90ca8394240c385d7a9aba174abf (default/frontend-service)",
+            "IpPermissions": [
+                {
+                    "IpProtocol": "tcp",
+                    "FromPort": 80,
+                    "ToPort": 80,
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                },
+                {
+                    "IpProtocol": "icmp",
+                    "FromPort": 3,
+                    "ToPort": 4,
+                    "UserIdGroupPairs": [],
+                    "IpRanges": [
+                        {
+                            "CidrIp": "0.0.0.0/0"
+                        }
+                    ],
+                    "Ipv6Ranges": [],
+                    "PrefixListIds": []
+                }
+            ]
+        },
+        {
+            "GroupId": "sg-04e22013f8084a1b8",
+            "IpPermissionsEgress": [],
+            "Tags": [
+                {
+                    "Key": "Terraform",
+                    "Value": "true"
+                },
+                {
+                    "Key": "Name",
+                    "Value": "hamza-vpc-default"
+                },
+                {
+                    "Key": "Environment",
+                    "Value": "dev"
+                }
+            ],
+            "VpcId": "vpc-0d1aa3113fcf591e5",
+            "SecurityGroupArn": "arn:aws:ec2:eu-north-1:838829464188:security-group/sg-04e22013f8084a1b8",
+            "OwnerId": "838829464188",
+            "GroupName": "default",
+            "Description": "default VPC security group",
+            "IpPermissions": []
+        }
+    ]
+}
